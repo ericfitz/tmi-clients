@@ -70,14 +70,7 @@ The script will:
 
 **Exit codes:** 0 = success, 1 = fatal error, 2 = completed with issues (test failures or patch warnings)
 
-### 3. Validate
-
-```bash
-cd python-client-generated
-uv run scripts/validate_regeneration.py
-```
-
-### 4. Test
+### 3. Test
 
 ```bash
 cd python-client-generated
@@ -92,7 +85,7 @@ uv run test_diagram_fixes.py
 uv run python3 -c "import tmi_client; print('Works')"
 ```
 
-### 5. Review & Commit
+### 4. Review & Commit
 
 ```bash
 git status
@@ -135,7 +128,6 @@ git clean -fd
 | `regenerate_ts.py` | repo root | Regenerate TypeScript client |
 | `regen_common.py` | repo root | Shared utilities for all regeneration scripts |
 | `analyze_spec_changes.py` | `python-client-generated/scripts/` | Analyze OpenAPI spec changes |
-| `validate_regeneration.py` | `python-client-generated/scripts/` | Validate regeneration output |
 
 ## Repository Layout
 
