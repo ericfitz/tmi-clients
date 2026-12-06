@@ -28,4 +28,6 @@ separate. They declare their own `requires-python` in uv inline metadata and are
   Releases already published keep their old metadata.
 - The lock no longer carries Python 3.10-only resolutions.
 - `python-client-generated/scripts/validate_regeneration.py` checks the floor through
-  `MIN_PYTHON`, which must match `patch_python_minimum_version`.
+  `MIN_PYTHON`, which must match `patch_python_minimum_version`. (Superseded 2026-12-06:
+  that script was removed as dead code; it targeted the pre-versioned swagger-codegen layout
+  and nothing ran it.)

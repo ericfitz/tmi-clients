@@ -100,7 +100,7 @@ Each entry in `cells` is a `oneOf` over `Node` and `Edge` and must match exactly
 
 ## Regeneration
 
-Scripts at the repo root: `regenerate_all.py` (orchestrator), `regenerate_python.py`, `regenerate_go.py`, `regenerate_ts.py`, `regen_common.py` (shared utilities). Analysis helpers for Python: `python-client-generated/scripts/analyze_spec_changes.py` and `validate_regeneration.py`.
+Scripts at the repo root: `regenerate_all.py` (orchestrator), `regenerate_python.py`, `regenerate_go.py`, `regenerate_ts.py`, `regen_common.py` (shared utilities). Analysis helper for Python: `python-client-generated/scripts/analyze_spec_changes.py`.
 
 **Requirements:** `openapi-generator` (`brew install openapi-generator`), plus `uv` (Python), `go`, or `node` as applicable; `git` and `gh` for the PR step.
 
