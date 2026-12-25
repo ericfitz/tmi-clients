@@ -46,8 +46,8 @@ class Hold:
 
 
 # Pins deliberately held below an upstream major, keyed by package name. Empty
-# while nothing is held. When adding a hold, keep it in sync with a matching
-# rule in .github/renovate.json and a comment next to the pin in regenerate_ts.py.
+# while nothing is held. When adding a hold, also put a comment next to the pin
+# in regenerate_ts.py.
 HOLDS: dict[str, Hold] = {}
 
 Version = tuple[int, int, int]

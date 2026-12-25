@@ -1,6 +1,6 @@
 # ADR 0004: Use deps-bump-bot (Renovate) for dependency updates; Dependabot for alerts only
 
-- **Status:** Accepted
+- **Status:** Superseded by ADR 0008
 - **Date:** 2026-10-08
 - **Decision by:** Eric Fitzgerald (human-made architectural decision)
 

@@ -1,0 +1,47 @@
+# Weekly dependency updates (docs/adr/0008-dependabot-replaces-renovate.md).
+#
+# npm and uv are lockfile-only: the regenerate_*.py scripts own the version
+# ranges, and a regeneration overwrites any bump made in a client directory's
+# manifest. check_regen_drift.py reports npm pins a major version behind.
+#
+# Go modules are left out on purpose: a `require` bump in a published module
+# raises every consumer's minimum. The Security Audit workflow runs govulncheck.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    commit-message:
+      prefix: "chore(deps)"
+    labels: ["dependencies"]
+    groups:
+      github-actions:
+        update-types: ["minor", "patch"]
+
+  - package-ecosystem: "npm"
+    directories: ["/typescript-client-generated/*"]
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    versioning-strategy: "lockfile-only"
+    commit-message:
+      prefix: "chore(deps)"
+    labels: ["dependencies"]
+    groups:
+      node-packages:
+        patterns: ["*"]
+
+  - package-ecosystem: "uv"
+    directories: ["/python-client-generated/*"]
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    versioning-strategy: "lockfile-only"
+    commit-message:
+      prefix: "chore(deps)"
+    labels: ["dependencies"]
+    groups:
+      python-packages:
+        patterns: ["*"]
