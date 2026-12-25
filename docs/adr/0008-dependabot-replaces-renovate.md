@@ -31,8 +31,7 @@ ADR 0004's constraints still hold:
 - Nothing proposes new ranges in `regenerate_ts.py` or a new `GO_VERSION` in
   `regenerate_go.py`. `check_regen_drift.py` still reports npm pins that are a
   major version behind; `GO_VERSION` is a manual decision.
-- Renovate opened fix PRs from security alerts within a day. The equivalent,
-  Dependabot security updates, is a repository setting that ADR 0004 turned off
-  and this change does not touch. While it is off, npm and Python fixes arrive
-  with the weekly updates and Go fixes are manual. The weekly Security Audit
-  workflow reports what is outstanding.
+- Dependabot security updates, which ADR 0004 turned off because Renovate opened
+  the fix PRs, are on again (Eric, 2026-12-25). It is a repository setting, not
+  part of `dependabot.yml`. The weekly Security Audit workflow reports what is
+  still outstanding.
